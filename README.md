@@ -113,7 +113,7 @@ Este proyecto fue desarrollado con un enfoque en la calidad del código, la fide
 
 ---
 
-**Autor:** João Leite
+**Autor:** João Leite  
 **Blog:** [Astral Thoughts](https://astralfracture.bearblog.dev/)
 
 ---
